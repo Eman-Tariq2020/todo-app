@@ -1,0 +1,76 @@
+.body-bg{
+    background:#f97316;
+    height:100vh;
+    align-items: center;
+    justify-content: center;
+    font-family: 'poppins', sans-serif;
+}
+
+.card{
+    max-width:700px;
+    margin:auto;
+}
+.form-control:focus {
+  outline: none;
+  box-shadow: none;
+  border-color: grey;
+}
+.enter-todo {
+    border-radius: 25px;
+    max-width: 300px;
+}
+.add-btn {
+    background-color: #f97316;
+    color: white;
+    border-top-right-radius: 25px;
+    border-bottom-right-radius: 25px;
+}
+.add-btn:hover {
+    background-color: #f97316;
+    color: white;
+}
+.card-box {
+    position: relative;
+}
+.card-overlay {
+    background-color: orange;
+    position: absolute;
+    inset: 0;
+    opacity: 0.5;
+}
+.card-content {
+    position: relative;
+    color: white;
+}    
+.btn-delete {
+    background-color: white;
+    color:#f97316;
+    position: relative;
+}
+.btn-delete .hover-icon {
+    display: none;
+}
+.btn-delete:hover .delete-icon {
+    display: none;
+}
+.btn-delete:hover .hover-icon {
+    display: inline-block;
+    transform: scale(1.2);
+}
+.btn-delete:hover {
+    color: #f97316;
+    background-color: white;
+}
+.btn-add {
+    background-color: white;
+}
+.btn-add:hover {
+    background-color: white;
+    color:#f97316;
+}
+.add-icon {
+    color:#f97316;
+}
+.btn-add:hover .add-icon {
+    transform: scale(1.2);
+}
